@@ -11,9 +11,9 @@
  */
 
 /* Default: Narrow (book-like, 720px) */
-:root {
-  --reader-width: 900px;
-}
+/* :root {
+  --reader-width: 720px;
+} */
 
 /* Medium: Comfortable (900px) */
 /* :root {
@@ -31,9 +31,9 @@
 } */
 
 /* Custom: Set your own value! */
-/* :root {
-  --reader-width: 850px;
-} */
+:root {
+  --reader-width: 900px;
+}
 
 /* ═══════════════════════════════════════════════════════════════════ */
 
