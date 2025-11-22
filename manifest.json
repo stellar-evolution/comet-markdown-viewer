@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Markdown Local Reader",
+  "version": "1.0.0",
+  "description": "Automatically renders local Markdown files (.md) with a beautiful, book-like reading view",
+
+  "permissions": [],
+
+  "content_scripts": [
+    {
+      "matches": ["file:///*"],
+      "js": ["lib/marked.min.js", "content.js"],
+      "css": ["reader.css"],
+      "run_at": "document_end"
+    }
+  ],
+
+  "icons": {
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

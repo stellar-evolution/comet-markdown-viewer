@@ -1,0 +1,258 @@
+/**
+ * Markdown Local Reader - Book-like Reading Style
+ *
+ * A comfortable, paper-like reading experience for local markdown files.
+ *
+ * ═══════════════════════════════════════════════════════════════════
+ * 🎨 EASY CUSTOMIZATION - Change the width here:
+ * ═══════════════════════════════════════════════════════════════════
+ *
+ * Uncomment ONE of these lines to choose your preferred width:
+ */
+
+/* Default: Narrow (book-like, 720px) */
+:root {
+  --reader-width: 900px;
+}
+
+/* Medium: Comfortable (900px) */
+/* :root {
+  --reader-width: 900px;
+} */
+
+/* Wide: Spacious (1100px) */
+/* :root {
+  --reader-width: 1100px;
+} */
+
+/* Full: Maximum readable (1400px) */
+/* :root {
+  --reader-width: 1400px;
+} */
+
+/* Custom: Set your own value! */
+/* :root {
+  --reader-width: 850px;
+} */
+
+/* ═══════════════════════════════════════════════════════════════════ */
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* Subtle paper background */
+  background-color: #FEFAE9;
+}
+
+body {
+  /* Remove default margins */
+  margin: 0;
+  padding: 0;
+  background-color: #FEFAE9;
+}
+
+/* Main reader container */
+.md-reader {
+  /* Centered column - width controlled by --reader-width variable above */
+  max-width: var(--reader-width);
+  margin: 40px auto;
+  padding: 0 20px 60px 20px;
+
+  /* Typography: serif font for book-like feel */
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #2B2118;
+
+  /* Smooth text rendering */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Headings */
+.md-reader h1,
+.md-reader h2,
+.md-reader h3,
+.md-reader h4,
+.md-reader h5,
+.md-reader h6 {
+  font-weight: bold;
+  color: #2B2118;
+  margin-top: 2.2em;
+  margin-bottom: 0.6em;
+  line-height: 1.3;
+}
+
+.md-reader h1 {
+  font-size: 2.2em;
+  margin-top: 0; /* No top margin for first heading */
+}
+
+.md-reader h2 {
+  font-size: 1.8em;
+}
+
+.md-reader h3 {
+  font-size: 1.5em;
+}
+
+.md-reader h4 {
+  font-size: 1.3em;
+}
+
+.md-reader h5 {
+  font-size: 1.1em;
+}
+
+.md-reader h6 {
+  font-size: 1em;
+  font-style: italic;
+}
+
+/* Paragraphs */
+.md-reader p {
+  margin: 1.2em 0;
+}
+
+/* Links */
+.md-reader a {
+  color: #1a5490;
+  text-decoration: underline;
+  text-decoration-color: rgba(26, 84, 144, 0.3);
+  text-underline-offset: 2px;
+  transition: all 0.2s ease;
+}
+
+.md-reader a:hover {
+  color: #0d3a6b;
+  text-decoration-color: rgba(26, 84, 144, 0.8);
+}
+
+/* Lists */
+.md-reader ul,
+.md-reader ol {
+  margin: 1.2em 0;
+  padding-left: 2em;
+}
+
+.md-reader li {
+  margin: 0.5em 0;
+}
+
+.md-reader ul ul,
+.md-reader ol ol,
+.md-reader ul ol,
+.md-reader ol ul {
+  margin: 0.3em 0;
+}
+
+/* Inline code */
+.md-reader code {
+  font-family: Menlo, Monaco, "Courier New", monospace;
+  font-size: 0.9em;
+  background-color: rgba(0, 0, 0, 0.05);
+  padding: 2px 6px;
+  border-radius: 3px;
+  color: #2B2118;
+}
+
+/* Code blocks */
+.md-reader pre {
+  background-color: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  padding: 16px;
+  margin: 1.5em 0;
+  overflow-x: auto;
+  line-height: 1.5;
+}
+
+.md-reader pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-size: 0.85em;
+  display: block;
+}
+
+/* Blockquotes */
+.md-reader blockquote {
+  margin: 1.5em 0;
+  padding: 0.5em 0 0.5em 1.5em;
+  border-left: 4px solid rgba(0, 0, 0, 0.15);
+  color: #4a4138;
+  font-style: italic;
+}
+
+.md-reader blockquote p {
+  margin: 0.8em 0;
+}
+
+/* Horizontal rules */
+.md-reader hr {
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  margin: 2.5em 0;
+}
+
+/* Images */
+.md-reader img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.5em auto;
+  border-radius: 2px;
+}
+
+/* Tables */
+.md-reader table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.5em 0;
+  font-size: 0.95em;
+}
+
+.md-reader th,
+.md-reader td {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.md-reader th {
+  background-color: rgba(0, 0, 0, 0.04);
+  font-weight: bold;
+}
+
+.md-reader tr:nth-child(even) {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+/* Strong and emphasis */
+.md-reader strong {
+  font-weight: bold;
+}
+
+.md-reader em {
+  font-style: italic;
+}
+
+/* Task lists (GitHub-style) */
+.md-reader input[type="checkbox"] {
+  margin-right: 0.5em;
+}
+
+/* Ensure first element has no top margin */
+.md-reader > *:first-child {
+  margin-top: 0;
+}
+
+/* Ensure last element has breathing room at bottom */
+.md-reader > *:last-child {
+  margin-bottom: 0;
+}

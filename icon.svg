@@ -1,0 +1,28 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle with paper color -->
+  <circle cx="64" cy="64" r="64" fill="#FEFAE9"/>
+
+  <!-- Markdown "M" symbol -->
+  <g transform="translate(24, 32)">
+    <!-- Left vertical line -->
+    <rect x="0" y="0" width="8" height="64" fill="#2B2118"/>
+
+    <!-- Left diagonal -->
+    <polygon points="8,0 28,32 28,24 8,0" fill="#2B2118"/>
+
+    <!-- Middle vertical -->
+    <rect x="24" y="0" width="8" height="64" fill="#2B2118"/>
+
+    <!-- Right diagonal -->
+    <polygon points="32,0 32,8 52,32 52,24 32,0" fill="#2B2118"/>
+
+    <!-- Right vertical -->
+    <rect x="52" y="0" width="8" height="64" fill="#2B2118"/>
+
+    <!-- Down arrow at bottom center -->
+    <polygon points="26,48 34,48 30,56" fill="#1a5490"/>
+  </g>
+
+  <!-- Border -->
+  <circle cx="64" cy="64" r="62" fill="none" stroke="#2B2118" stroke-width="2"/>
+</svg>
