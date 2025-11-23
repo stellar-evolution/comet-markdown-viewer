@@ -6,6 +6,7 @@ A lightweight Chrome extension (Manifest V3) that automatically renders local Ma
 
 - ✨ **Automatic rendering** – Opens `.md` files with a clean, readable layout
 - 📖 **Book-like design** – Serif fonts, comfortable line spacing, and a paper-like background
+- ⌨️ **Fullscreen mode** – Press `Control+`` to toggle fullscreen (hides tabs & UI)
 - 🔒 **100% local** – No network requests, all processing happens in your browser
 - ⚡ **Lightweight** – Minimal dependencies, uses the fast `marked.js` parser
 - 🎯 **File URLs only** – Only activates on local `file://` URLs, never on web pages
@@ -83,7 +84,9 @@ On **Linux**:
 
 1. **Double-click** any `.md` file (or drag it into Comet Browser)
 2. The extension automatically renders it with the book-like layout
-3. Enjoy reading!
+3. **Optional:** Press **Control+`** (backtick) to toggle fullscreen mode (hides tabs & UI)
+   - Press **Control+`** again or **Escape** to exit fullscreen
+4. Enjoy reading!
 
 ## File Structure
 

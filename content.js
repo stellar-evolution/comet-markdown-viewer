@@ -119,6 +119,34 @@
     link.rel = 'stylesheet';
     link.href = chrome.runtime.getURL('reader.css');
     document.head.appendChild(link);
+
+    // Add fullscreen toggle via Escape key
+    addEscapeFullscreenToggle();
+  }
+
+  /**
+   * Add keyboard fullscreen toggle functionality
+   * Press Control+` (backtick) to toggle fullscreen (Escape also exits)
+   */
+  function addEscapeFullscreenToggle() {
+    document.addEventListener('keydown', (e) => {
+      // Check for Control+` (backtick)
+      if (e.key === '`' && e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
+        // Prevent default browser behavior
+        e.preventDefault();
+
+        // Toggle fullscreen
+        if (!document.fullscreenElement) {
+          // Enter fullscreen
+          document.documentElement.requestFullscreen().catch(err => {
+            console.error('Fullscreen request failed:', err);
+          });
+        } else {
+          // Exit fullscreen
+          document.exitFullscreen();
+        }
+      }
+    });
   }
 
   /**
